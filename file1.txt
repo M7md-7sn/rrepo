@@ -1,2 +1,4 @@
 First line in file1.txt
 Second Line in file1.txt
+Third line in file
+Fourth line
